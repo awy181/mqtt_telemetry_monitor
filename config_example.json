@@ -1,0 +1,9 @@
+{
+  "scenario": "warehouse_temperature_humidity_monitoring",
+  "broker": "broker.hivemq.com",
+  "port": 1883,
+  "topic": "warehouse/room1/telemetry",
+  "username": "",
+  "password": "",
+  "client_id": "mqtt-telemetry-demo"
+}
